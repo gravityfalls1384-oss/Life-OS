@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173e39">
+  <meta name="description" content="LIFE OS؛ فضای یکپارچه برای زمان، کار، عادت و رشد شخصی">
+  <title>LIFE OS | فضای زندگی</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-block"><div class="brand-mark">✦</div><div><strong>LIFE OS</strong><span>فضای زندگی</span></div></div>
+      <div class="sidebar-rule"></div>
+      <nav id="nav" aria-label="بخش‌های برنامه"></nav>
+      <div class="sidebar-foot"><span class="status-led"></span><span>نسخه‌ی محلی · داده روی دستگاه</span></div>
+    </aside>
+    <main class="main-shell">
+      <header class="topbar">
+        <div><span class="eyebrow">LIFE OS · دفتر فرمان زندگی</span><h1 id="title"></h1><p id="subtitle"></p></div>
+        <div class="top-actions"><button id="menuButton" class="mobile-menu" type="button">بخش‌ها ☰</button><button type="button" class="quick-add" data-page="tasks">＋ ثبت تسک</button></div>
+      </header>
+      <div class="development-banner"><span class="banner-icon">◈</span><div><strong>نسخه‌ی سازنده</strong><p>این نسخه برای داده‌ی واقعی محلی آماده است؛ حساب کاربری و همگام‌سازی Supabase در مرحله‌ی بعد اضافه می‌شود.</p></div></div>
+      <div id="error" role="alert" hidden></div>
+      <div id="content"></div>
+      <footer><span>LIFE OS</span> · طراحی پیکسلی با الهام از باغ ایرانی · داده‌ها در مرورگر شما نگهداری می‌شوند</footer>
+    </main>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
